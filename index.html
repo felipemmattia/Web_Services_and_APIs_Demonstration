@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apresentação: Web Services</title>
+    <!-- W3.CSS -->
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="w3-light-grey">
+
+    <!-- Navbar -->
+    <div class="w3-top">
+        <div class="w3-bar w3-blue-grey w3-card w3-left-align w3-large">
+            <a href="#" class="w3-bar-item w3-button w3-padding-large w3-white">Início</a>
+            <a href="#conceitos" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">Conceitos</a>
+            <a href="#demo-rest" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">REST</a>
+            <a href="#demo-soap" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">SOAP</a>
+            <a href="#demo-xmlrpc" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">XML-RPC</a>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="w3-container w3-blue-grey w3-center" style="padding:128px 16px">
+        <h1 class="w3-margin w3-jumbo"><i class="fa-solid fa-network-wired"></i> Web Services</h1>
+        <p class="w3-xlarge">Guia prático e demonstração interativa de REST, SOAP e XML-RPC</p>
+    </header>
+
+    <!-- Seção de Conceitos -->
+    <div id="conceitos" class="w3-row-padding w3-padding-64 w3-container">
+        <div class="w3-content">
+            <div class="w3-twothird">
+                <h1>O que são Web Services?</h1>
+                <h5 class="w3-padding-32">
+                    Web Services são soluções que permitem a integração e a comunicação entre sistemas diferentes pela rede, utilizando protocolos padronizados. Eles funcionam de maneira independente de linguagem e plataforma, permitindo que uma aplicação em Java converse com outra em PHP ou JavaScript, por exemplo.
+                </h5>
+
+                <p class="w3-text-grey">
+                    <b>Papel fundamental:</b> Promover a interoperabilidade e abstrair a complexidade. Um sistema cliente não precisa saber como o servidor processa a informação; ele apenas precisa saber como enviar a requisição e interpretar a resposta.
+                </p>
+
+                <h4>Arquitetura Peer-to-Peer e Consumo</h4>
+                <p class="w3-text-grey">
+                    Embora frequentemente usemos uma arquitetura Cliente-Servidor (onde consumimos APIs de terceiros), Web Services também brilham em arquiteturas Peer-to-Peer, onde serviços funcionam simultaneamente como clientes e provedores. Um serviço de e-commerce (cliente) pode consultar um serviço de correios (provedor) para frete, mas este mesmo e-commerce também pode expor um serviço para parceiros consultarem estoque.
+                </p>
+
+                <h4>Eliminação de Redundância e Reuso</h4>
+                <p class="w3-text-grey">
+                    Em vez de reescrever um sistema de cálculo de impostos para a aplicação web, o aplicativo mobile e o ERP interno, um único Web Service é criado. Todos os sistemas consomem este mesmo serviço, eliminando duplicação de código, centralizando regras de negócio e facilitando a manutenção.
+                </p>
+            </div>
+            <div class="w3-third w3-center">
+                <i class="fa-solid fa-server w3-padding-64 w3-text-blue-grey" style="font-size:150px"></i>
+            </div>
+        </div>
+    </div>
+
+    <div class="w3-container w3-light-grey w3-padding-64">
+        <div class="w3-content">
+            <h2 class="w3-center w3-margin-bottom">Protocolos Principais</h2>
+            <div class="w3-row-padding">
+                <div class="w3-third w3-margin-bottom">
+                    <ul class="w3-ul w3-border w3-white w3-center w3-hover-shadow">
+                        <li class="w3-black w3-xlarge w3-padding-32">REST</li>
+                        <li class="w3-padding-16">Representational State Transfer</li>
+                        <li class="w3-padding-16">Usa os métodos do HTTP (GET, POST, PUT, DELETE)</li>
+                        <li class="w3-padding-16">Leve e flexível (geralmente trafega JSON)</li>
+                        <li class="w3-padding-16">
+                            Padrão de mercado atual devido à simplicidade e escalabilidade.
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="w3-third w3-margin-bottom">
+                    <ul class="w3-ul w3-border w3-white w3-center w3-hover-shadow">
+                        <li class="w3-teal w3-xlarge w3-padding-32">SOAP</li>
+                        <li class="w3-padding-16">Simple Object Access Protocol</li>
+                        <li class="w3-padding-16">Protocolo rígido baseado em XML</li>
+                        <li class="w3-padding-16">Possui contrato estrito (WSDL)</li>
+                        <li class="w3-padding-16">
+                            Forte em ambientes corporativos que exigem alta segurança e transações complexas.
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="w3-third w3-margin-bottom">
+                    <ul class="w3-ul w3-border w3-white w3-center w3-hover-shadow">
+                        <li class="w3-blue-grey w3-xlarge w3-padding-32">XML-RPC</li>
+                        <li class="w3-padding-16">Remote Procedure Call via XML</li>
+                        <li class="w3-padding-16">Chamadas de procedimentos remotos usando HTTP</li>
+                        <li class="w3-padding-16">Estrutura fixa de XML para requests e responses</li>
+                        <li class="w3-padding-16">
+                            Precursor do SOAP, mais simples, mas menos flexível do que REST.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Demonstração REST -->
+    <div id="demo-rest" class="w3-row-padding w3-padding-64 w3-container">
+        <div class="w3-content">
+            <h2><i class="fa-solid fa-bolt w3-text-amber"></i> Demonstração 1: REST (ViaCEP)</h2>
+            <p>O REST utiliza verbos HTTP (como GET) e URLs intuitivas. A resposta na web moderna geralmente é em formato JSON. Neste exemplo, faremos um GET para o serviço público do ViaCEP.</p>
+
+            <div class="w3-card-4 w3-white w3-margin-bottom">
+                <header class="w3-container w3-light-grey">
+                    <h4>Busca de Endereço por CEP</h4>
+                </header>
+                <div class="w3-container w3-padding">
+                    <label>Digite um CEP (ex: 01001-000)</label>
+                    <input class="w3-input w3-border" type="text" id="cep-input" placeholder="01001000" maxlength="8">
+                    <button class="w3-button w3-blue-grey w3-margin-top" onclick="fetchREST()">Consultar via REST</button>
+
+                    <div id="rest-loading" class="w3-margin-top" style="display:none;"><i class="fa-solid fa-spinner fa-spin"></i> Processando requisição...</div>
+
+                    <div class="w3-row-padding w3-margin-top">
+                        <div class="w3-half">
+                            <h5>Ação no Frontend</h5>
+                            <pre class="w3-code jsHigh">fetch(`https://viacep.com.br/ws/${cep}/json/`)
+  .then(res => res.json())
+  .then(data => show(data));</pre>
+                        </div>
+                        <div class="w3-half">
+                            <h5>Resposta do Serviço (JSON)</h5>
+                            <pre class="w3-code w3-pale-yellow" id="rest-result">Aguardando requisição...</pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Demonstração SOAP -->
+    <div id="demo-soap" class="w3-row-padding w3-padding-64 w3-container w3-light-grey">
+        <div class="w3-content">
+            <h2><i class="fa-solid fa-envelope w3-text-teal"></i> Demonstração 2: SOAP (Conversor de Temperatura)</h2>
+            <p>O SOAP é estruturado com um Envelope, contendo o corpo da mensagem. Exige o envio de um XML estruturado via POST. Utilizamos um serviço público da W3Schools.</p>
+
+            <div class="w3-card-4 w3-white w3-margin-bottom">
+                <header class="w3-container w3-light-grey">
+                    <h4>Celsius para Fahrenheit</h4>
+                </header>
+                <div class="w3-container w3-padding">
+                    <label>Temperatura em Celsius</label>
+                    <input class="w3-input w3-border" type="number" id="celsius-input" value="20">
+                    <button class="w3-button w3-teal w3-margin-top" onclick="fetchSOAP()">Converter via SOAP</button>
+
+                    <div id="soap-loading" class="w3-margin-top" style="display:none;"><i class="fa-solid fa-spinner fa-spin"></i> Processando XML Envelope...</div>
+
+                    <div class="w3-row-padding w3-margin-top">
+                        <div class="w3-half">
+                            <h5>Payload Enviado (XML Envelope)</h5>
+                            <pre class="w3-code htmlHigh" id="soap-request-code">Aguardando...</pre>
+                        </div>
+                        <div class="w3-half">
+                            <h5>Resposta e Processamento</h5>
+                            <pre class="w3-code w3-pale-blue" id="soap-result">Aguardando requisição...</pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Demonstração XML-RPC -->
+    <div id="demo-xmlrpc" class="w3-row-padding w3-padding-64 w3-container">
+        <div class="w3-content">
+            <h2><i class="fa-solid fa-code w3-text-blue-grey"></i> Demonstração 3: XML-RPC (Simulação de Chamada)</h2>
+            <p>No XML-RPC, chamamos métodos remotos passando um XML com <code>&lt;methodCall&gt;</code>. Como serviços XML-RPC abertos e com CORS liberado são escassos, esta é uma demonstração de como a requisição é estruturada no front-end, processando um retorno XML-RPC.</p>
+
+            <div class="w3-card-4 w3-white w3-margin-bottom">
+                <header class="w3-container w3-light-grey">
+                    <h4>Consulta de Status do Sistema</h4>
+                </header>
+                <div class="w3-container w3-padding">
+                    <p>Ao clicar no botão, geraremos um payload no padrão XML-RPC para o método <code>system.getStatus</code> e faremos o parsing da resposta.</p>
+                    <button class="w3-button w3-dark-grey w3-margin-top" onclick="fetchXMLRPC()">Simular Chamada XML-RPC</button>
+
+                    <div id="xmlrpc-loading" class="w3-margin-top" style="display:none;"><i class="fa-solid fa-spinner fa-spin"></i> Executando RPC...</div>
+
+                    <div class="w3-row-padding w3-margin-top">
+                        <div class="w3-half">
+                            <h5>Payload XML-RPC (POST)</h5>
+                            <pre class="w3-code htmlHigh" id="xmlrpc-request-code">Aguardando...</pre>
+                        </div>
+                        <div class="w3-half">
+                            <h5>Dados Parsados da Resposta</h5>
+                            <pre class="w3-code w3-pale-green" id="xmlrpc-result">Aguardando requisição...</pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="w3-container w3-padding-64 w3-center w3-opacity">
+        <p>Desenvolvido para apresentação técnica de Web Services</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="https://www.w3schools.com/lib/w3codecolor.js"></script>
+    <script>
+        // Inicializa o W3 Code Color (Syntax Highlighting)
+        w3CodeColor();
+    </script>
+</body>
+</html>

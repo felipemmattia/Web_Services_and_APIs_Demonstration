@@ -1,0 +1,43 @@
+/*
+ * style.css
+ * Estilos adicionais personalizados sobre o W3.CSS
+ */
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Espaçamento para o navbar fixo */
+header {
+    margin-top: 40px;
+}
+
+/* Formatação melhorada para blocos de código */
+pre.w3-code {
+    border-left: 4px solid #607d8b;
+    padding: 12px;
+    background-color: #f4f4f4;
+    white-space: pre-wrap; /* Permite quebrar linha se for muito longo */
+    word-break: break-all;
+    font-size: 13px;
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+/* Efeito de transição nas cards */
+.w3-card-4 {
+    transition: transform 0.2s ease-in-out;
+}
+
+.w3-card-4:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2) !important;
+}
+
+textarea {
+    resize: vertical;
+    font-family: monospace;
+    background-color: #f1f1f1;
+    border: 1px solid #ccc;
+    padding: 5px;
+}
